@@ -19,7 +19,7 @@
   background-size: 500px !important;
   background-position: 50% 30% !important;
 }
-
+/*
 .scrollerInner__36d07::after,
 .scrollerInner__36d07::before {
     content: "" !important;
@@ -89,6 +89,7 @@
     }
 }
 
+*/
 
 div[class*="appDiv"],
 nav[class*="guilds"],
