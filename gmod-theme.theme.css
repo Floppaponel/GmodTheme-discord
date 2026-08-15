@@ -1,0 +1,197 @@
+/**
+  * @name Gmod
+  * @author Floppaponel
+  * @version Build 150826
+  * @description Gmod fan theme for discord
+  * @authorId 1204005328551805033
+*/
+
+:root {
+  --Gmodtheme-sec: #118fff;
+  --Gmodtheme-links: #118fff;
+  --Gmodtheme-icon: url(https://upload.wikimedia.org/wikipedia/commons/9/97/Garry%27s_Mod_logo.svg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=original);
+  --background-blur: 0px;
+  --Gmodtheme-dark: #6a6a6a;
+}
+
+.wrapper__6e9f8[data-list-item-id="guildsnav___home"] .childWrapper__6e9f8 {
+  background: var(--Gmodtheme-icon) center/cover no-repeat !important;
+  min-width: 50px;
+  min-height: 50px;
+  background-size: 40px !important;
+}
+.wrapper__6e9f8[data-list-item-id="guildsnav___home"] .childWrapper__6e9f8 svg {
+  display: none;
+}
+
+.scrollerInner__36d07, .app_b36f1c {
+    background: none !important;
+    position: relative !important;
+    isolation: isolate !important; 
+}
+
+.container__37e49{
+  background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5)), url(https://clan.fastly.steamstatic.com/images/742793/0ff4a7e616b9b4b849fd66f59600f781de91962f.jpg);
+  background-size: 500px !important;
+  background-position: 50% 30% !important;
+}
+
+.scrollerInner__36d07::after,
+.scrollerInner__36d07::before {
+    content: "" !important;
+    position: fixed !important;
+    
+    top: 9.6vh !important;
+    left: 10vw !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
+
+.scrollerInner__36d07::after {
+    z-index: -2 !important;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 1)), url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4000/ss_a6133770663ff34d535adf050f2af64ab47a6974.1920x1080.jpg?t=1776868682') !important;
+    
+    animation: moveFirstBg 30s infinite ease-in-out;
+}
+
+.scrollerInner__36d07::before {
+    z-index: -1 !important;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 1)), url('https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4000/ss_d314d7dba0987b3e7f49154964bda0ae74ee5161.1920x1080.jpg?t=1776868682') !important;
+    
+    animation: fadeBg 30s infinite ease-in-out, moveSecondBg 30s infinite ease-in-out;
+}
+
+@keyframes fadeBg {
+    0%, 40% { opacity: 0; }
+    50%, 90% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+@keyframes moveFirstBg {
+    0% { 
+        transform: scale(1.03) rotate(0deg); 
+        transform-origin: center center;
+    }
+    40% { 
+        transform: scale(1.07) rotate(1deg);
+        transform-origin: center center;
+    }
+    50%, 100% { 
+        transform: scale(1.03) rotate(0deg); 
+        transform-origin: center center;
+    }
+}
+
+@keyframes moveSecondBg {
+    0%, 40% { 
+        transform: scale(1.03) rotate(0deg); 
+        transform-origin: center center;
+    }
+    50% { 
+        transform: scale(1.03) rotate(0deg); 
+        transform-origin: center center;
+    }
+    90% { 
+        transform: scale(1.07) rotate(-1deg); 
+        transform-origin: center center;
+    }
+    100% { 
+        transform: scale(1.03) rotate(0deg); 
+        transform-origin: center center;
+    }
+}
+
+
+div[class*="appDiv"],
+nav[class*="guilds"],
+div[class*="sidebar"],
+div[class*="panels"],
+main[class*="chatContent"],
+aside[class*="members"],
+aside[class*="aside"],
+div[class*="outer"]
+{
+    z-index: 1;
+}
+
+.activityPanel__5e434:has([aria-label*="Hammer"]) {
+    background: rgba(234, 132, 12, 0.4) !important;
+    border: 1px solid rgba(234, 132, 12, 0.7) !important;
+    box-shadow: inset 0 0 15px rgba(234, 132, 12, 0.3);
+}
+
+.activityPanel__5e434:has([aria-label*="Hammer++"]) {
+    background: rgba(144, 0, 151, 0.4) !important;
+    border: 1px solid rgba(144, 0, 151, 0.7) !important;
+    box-shadow: inset 0 0 15px rgba(144, 0, 151, 0.3);
+}
+
+.activityPanel__5e434:has([aria-label*="Garry's Mod"]) {
+    position: relative !important;
+    overflow: hidden !important;
+    background: rgba(18, 130, 234, 0.45) !important;
+    border: 1px solid rgba(18, 130, 234, 0.8) !important;
+    box-shadow: inset 0 0 15px rgba(18, 130, 234, 0.3);
+    z-index: 1 !important;
+
+    max-height: 32px;
+    height: 32px;
+
+    transition: max-height 0.4s ease-in-out, background 0.4s ease-in-out, padding 0.4s ease-in-out !important;
+}
+
+.activityPanel__5e434:has([aria-label*="Garry's Mod"])::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: -1 !important;
+    
+    background-image: url('https://i.ytimg.com/vi/jMw0CVciy7g/maxresdefault.jpg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    left: 10vh;
+    
+    opacity: 0 !important;
+    
+    transition: opacity 0.4s ease-in-out !important;
+}
+
+.activityPanel__5e434:has([aria-label*="Garry's Mod"]):hover::before {
+    opacity: 1 !important;
+}
+
+.activityPanel__5e434:has([aria-label*="Garry's Mod"]):hover {
+    border-color: rgba(18, 130, 234, 1) !important;
+    box-shadow: inset 0 0 20px rgba(18, 130, 234, 0.5);
+    cursor: pointer;
+    height: 150px !important;
+    max-height: 150px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    
+    align-items: center !important; 
+    
+    justify-content: center !important; 
+    
+    padding-top: 10px !important; 
+    box-sizing: border-box !important;
+}
+
+.activityPanel__5e434:has([aria-label*="Garry's Mod"]):hover > div:not(::before) {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.activityPanel__5e434:has([aria-label*="Garry's Mod"]):hover * {
+    color: #fff !important;
+}
